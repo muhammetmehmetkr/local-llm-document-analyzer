@@ -76,7 +76,7 @@ def summarize_document(pdf_text:str) -> str:
 
     return response.choices[0].message.content.strip()
 
-pdf_path = "test.pdf"
+pdf_path = "documents/test.pdf"
 pdf_text = read_pdf(pdf_path)
 summary = summarize_document(pdf_text)
 

@@ -17,3 +17,7 @@ docker run --rm --gpus all `
   --port 8000 `
   --gpu-memory-utilization 0.75
   ```
+
+```bash
+pip install -r requirements.txt
+```

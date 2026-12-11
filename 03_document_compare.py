@@ -34,8 +34,8 @@ def read_pdf(pdf_path: str) -> str:
 
     return pdf_text
 
-COMPANY_A = "comp_a.pdf"
-COMPANY_B = "comp_b.pdf"
+COMPANY_A = "documents/comp_a.pdf"
+COMPANY_B = "documents/comp_b.pdf"
 
 def compare_document(document_a: str, document_b: str, user_question: str) -> str:
     prompt = f"""
